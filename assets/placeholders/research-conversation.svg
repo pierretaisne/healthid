@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-label="Illustration placeholder">
+<rect width="1600" height="1200" fill="#FCEBD3"/>
+<rect x="240" y="700" width="1120" height="44" rx="22" fill="#114FFE"/>
+<rect x="320" y="744" width="34" height="300" fill="#114FFE" opacity=".45"/><rect x="1246" y="744" width="34" height="300" fill="#114FFE" opacity=".45"/>
+<circle cx="420" cy="360" r="80" fill="#114FFE"/><path d="M320 700 L335 500 Q345 450 420 450 Q495 450 505 500 L520 700 Z" fill="#114FFE"/>
+<circle cx="1180" cy="360" r="80" fill="#8FA9FF"/><path d="M1080 700 L1095 500 Q1105 450 1180 450 Q1255 450 1265 500 L1280 700 Z" fill="#8FA9FF"/>
+<rect x="620" y="610" width="260" height="90" rx="10" fill="#FFF8EE" stroke="#114FFE" stroke-width="6"/>
+<rect x="862" y="590" width="26" height="60" rx="6" fill="#F45116"/>
+<rect x="940" y="640" width="90" height="60" rx="10" fill="#D6E0FF"/>
+</svg>

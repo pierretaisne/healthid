@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Illustration placeholder">
+<rect width="1200" height="1200" fill="#FCEBD3"/>
+<rect x="120" y="760" width="960" height="40" rx="20" fill="#114FFE" opacity=".2"/>
+<rect x="160" y="300" width="460" height="460" rx="24" fill="#FFF8EE" stroke="#114FFE" stroke-width="6"/>
+<rect x="160" y="300" width="460" height="80" rx="24" fill="#114FFE"/>
+<g fill="#D6E0FF"><rect x="190" y="410" width="64" height="60" rx="8"/><rect x="276" y="410" width="64" height="60" rx="8"/><rect x="362" y="410" width="64" height="60" rx="8"/><rect x="448" y="410" width="64" height="60" rx="8"/><rect x="534" y="410" width="64" height="60" rx="8"/><rect x="190" y="492" width="64" height="60" rx="8"/><rect x="276" y="492" width="64" height="60" rx="8"/><rect x="362" y="492" width="64" height="60" rx="8"/><rect x="448" y="492" width="64" height="60" rx="8"/><rect x="534" y="492" width="64" height="60" rx="8"/><rect x="190" y="574" width="64" height="60" rx="8"/><rect x="276" y="574" width="64" height="60" rx="8"/><rect x="362" y="574" width="64" height="60" rx="8"/><rect x="448" y="574" width="64" height="60" rx="8"/><rect x="534" y="574" width="64" height="60" rx="8"/><rect x="190" y="656" width="64" height="60" rx="8"/><rect x="276" y="656" width="64" height="60" rx="8"/><rect x="362" y="656" width="64" height="60" rx="8"/><rect x="448" y="656" width="64" height="60" rx="8"/><rect x="534" y="656" width="64" height="60" rx="8"/></g>
+<circle cx="394" cy="522" r="50" fill="none" stroke="#F45116" stroke-width="10"/>
+<rect x="700" y="260" width="300" height="560" rx="40" fill="#1D2124"/>
+<rect x="722" y="300" width="256" height="480" rx="20" fill="#FFF8EE"/>
+<rect x="746" y="340" width="208" height="90" rx="14" fill="#D6E0FF"/><rect x="746" y="450" width="208" height="90" rx="14" fill="#D6E0FF"/><rect x="746" y="560" width="208" height="90" rx="14" fill="#114FFE" opacity=".7"/>
+<path d="M640 980 Q760 900 880 940" stroke="#114FFE" stroke-width="40" stroke-linecap="round" fill="none"/>
+</svg>
