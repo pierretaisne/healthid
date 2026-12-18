@@ -595,3 +595,31 @@ nav.top .pages-m{display:none}
 @media (prefers-reduced-motion:reduce){.uc-body,.uc-stack img,.uc-btn span:last-child{transition:none}}
 
 .shot-texts .shot-text{align-self:end;padding-bottom:0}
+
+/* ===== Walkthrough: scrubbed vertical stack ===== */
+/* Runway: one sticky viewport plus ~100vh of scroll per step. */
+.shots.is-scrub{--pin-h:calc(100vh - 66px);height:calc(var(--pin-h) + var(--steps) * 100vh)}
+@supports (height:100svh){.shots.is-scrub{--pin-h:calc(100svh - 66px)}}
+.shots.is-scrub .shots-pin{height:var(--pin-h)}
+/* The stationary product viewport: frame styling moves here, screens slide inside it. */
+.shots.is-scrub .shot-frames{display:block;position:relative;margin-left:10%;width:62.77vw;aspect-ratio:2000/1500;overflow:hidden;background:var(--card);border:1px solid var(--line);border-right:0;border-radius:14px 0 0 14px;box-shadow:var(--shadow);contain:paint}
+.shots.is-scrub .shot-frame{position:absolute;inset:0;margin:0;opacity:1;transition:none;pointer-events:auto;will-change:transform;backface-visibility:hidden}
+.shots.is-scrub .imgframe{width:100%;height:100%;border:0;border-radius:0;box-shadow:none;background:none}
+.shots.is-scrub .imgframe img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.shots.is-scrub .shot-text{transition:none;will-change:transform,opacity}
+@media (min-width:1600px){.shots.is-scrub .shot-frames{margin-left:20%;width:calc(var(--wrapw) * .938)}}
+
+/* Natural vertical sequence (small or short screens): text, then its screen. */
+.shots.is-flow{height:auto}
+.shots.is-flow .shots-pin{position:static;height:auto;display:block}
+.shots.is-flow .shots-grid{display:flex;flex-direction:column}
+.shots.is-flow .shot-texts,.shots.is-flow .shot-frames{display:contents}
+.shots.is-flow .shot-text,.shots.is-flow .shot-frame{opacity:1!important;transform:none!important;pointer-events:auto!important;visibility:visible!important;transition:none!important}
+.shots.is-flow .shot-text{margin-top:48px}
+.shots.is-flow .shot-frame{margin:24px 0 32px}
+.shots.is-flow .imgframe{width:100%}
+.shots .shot-texts .shot-text:nth-child(1){order:1}.shots .shot-frames .shot-frame:nth-child(1){order:2}
+.shots .shot-texts .shot-text:nth-child(2){order:3}.shots .shot-frames .shot-frame:nth-child(2){order:4}
+.shots .shot-texts .shot-text:nth-child(3){order:5}.shots .shot-frames .shot-frame:nth-child(3){order:6}
+.shots .shot-texts .shot-text:nth-child(4){order:7}.shots .shot-frames .shot-frame:nth-child(4){order:8}
+@media (max-width:900px){.shots .shots-grid{display:flex;flex-direction:column}.shots.is-flow .imgframe{width:140vw}}
