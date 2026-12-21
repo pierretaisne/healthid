@@ -623,3 +623,13 @@ nav.top .pages-m{display:none}
 .shots .shot-texts .shot-text:nth-child(3){order:5}.shots .shot-frames .shot-frame:nth-child(3){order:6}
 .shots .shot-texts .shot-text:nth-child(4){order:7}.shots .shot-frames .shot-frame:nth-child(4){order:8}
 @media (max-width:900px){.shots .shots-grid{display:flex;flex-direction:column}.shots.is-flow .imgframe{width:140vw}}
+
+/* Technology: Inside HealthIntel */
+.tech{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.tech-card{display:flex;flex-direction:column;gap:10px}
+.tech-art{aspect-ratio:720/420;border-radius:12px;overflow:hidden;background:#083BD0;margin-bottom:14px}
+.tech-art img{display:block;width:100%;height:100%;object-fit:cover}
+.tech-card .label{color:var(--blue);font-size:13px}
+.tech-card h3{font-size:22px;font-weight:500;letter-spacing:-.01em}
+.tech-card p{font-size:15px;color:var(--muted);max-width:38ch}
+@media (max-width:900px){.tech{grid-template-columns:1fr;gap:40px}.tech-card p{max-width:none}}
