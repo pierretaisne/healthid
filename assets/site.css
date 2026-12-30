@@ -633,3 +633,9 @@ nav.top .pages-m{display:none}
 .tech-card h3{font-size:22px;font-weight:500;letter-spacing:-.01em}
 .tech-card p{font-size:15px;color:var(--muted);max-width:38ch}
 @media (max-width:900px){.tech{grid-template-columns:1fr;gap:40px}.tech-card p{max-width:none}}
+
+/* How we start + use-case placeholder */
+.steps.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+@media (max-width:900px){.steps.three{grid-template-columns:minmax(0,1fr);row-gap:32px}}
+.uc-stack .ph{position:absolute;inset:0;aspect-ratio:auto;opacity:0;transition:opacity .6s ease}
+.uc-stack .ph.on{opacity:1}
